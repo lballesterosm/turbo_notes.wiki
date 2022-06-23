@@ -1,4 +1,11 @@
 # To add Azure as target
+## Requirements
+To add Azure as target, you need to complete the following requisites:
+* To have administrator credentials over the Azure Subscriptions.
+* Administrator access over Turbonomic platform.
+* Communication through 80, 443 TCP port bidirectional from Turbonomic server to Azure URLs.
+
+
 ## Get the tenant ID:
 1. Login to the Azure portal
 2. Click on the up-right gear
