@@ -7,7 +7,7 @@ In this document i'll present the 2 must popular installation: on VMWare and on 
 
 [Turbonomic Installation (on VMware)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic_OVA)
 
-[Turbonomic Installation (on Kubernetes)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic_k8s)
+[Turbonomic Installation (on Kubernetes)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic-on-k8s)
 
 
 In the following links, you can find the most common targets for Turbonomic.
