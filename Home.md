@@ -1,6 +1,14 @@
 Welcome to the turbo_notes wiki! These guides are notes from the field and and are intended for testing purposes.
 If you need to deploy Turbonomic for production environments, please see the official Turbonomic documentation: [Target Configuration Guide and Installation Guide](https://docs.turbonomic.com/) which are bi-weekly updated.
 
+
+You can install Turbonomic server as a traditional virtual machine (on MS Hyper-v or VMWare) or as container on a Kubernetes cluster/Openshift cluster using operators.
+In this document i'll present the 2 must popular installation: on VMWare and on Kubernetes.
+
+[Turbonomic Installation (on VMware)] (https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic_OVA)
+[Turbonomic Installation (on Kubernetes)] (https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic_k8s)
+
+
 In the following links, you can find the most common targets for Turbonomic.
 
 [Azure target configuration](https://github.com/lballesterosm/turbo_notes/wiki/Azure)
