@@ -5,7 +5,7 @@ If you need to deploy Turbonomic for production environments, please see the off
 You can install Turbonomic server as a traditional virtual machine (on MS Hyper-v or VMWare) or as container on a Kubernetes cluster/Openshift cluster using operators.
 In this document i'll present the 2 must popular installation: on VMWare and on Kubernetes.
 
-[Turbonomic Installation (on VMware)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic_OVA)
+[Turbonomic Installation (on VMware)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic-on-VMWare)
 
 [Turbonomic Installation (on Kubernetes)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic-on-k8s)
 
