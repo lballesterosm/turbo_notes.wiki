@@ -45,7 +45,7 @@ To add AWS as target on the Turbonomic portal:
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/03e0e741ac3d6fc76db3f240cae7e3df1674ce70/images/AWS/05_AWS_Target.png)
 
-7. Enter the **Target name**, **access key** and **secret access key**, generated before.
+7. Enter the **Target name**, **access key** and **secret access key**, generated before and click in the **Add** button.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/03e0e741ac3d6fc76db3f240cae7e3df1674ce70/images/AWS/06_Turbonomic_AWS_Target_Configuration.png)
 
