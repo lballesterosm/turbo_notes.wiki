@@ -24,6 +24,9 @@ Before you install Turbonomic in your environment, you have to complete the foll
 3. Click on **Import OVF**
 4. Wait for the process (15 mins average)
 
+![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/01_OVA_Import.png)
+
+
 # Turbonomic configuration
 ## Set Passwords
 1. Power on the Turbonomic virtual machine.
@@ -54,6 +57,7 @@ Before you install Turbonomic in your environment, you have to complete the foll
 10. In **Do you want to configure a Network Time Source? (y/n) ::** type **n**
 11. In  **Do you want to restart the network now? (y/n) ::** type **y**
 
+![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/03_Network_Configuration.png)
 
 ## Turbonomic deployment
 1. Access to the command line console as root.
@@ -62,6 +66,8 @@ Before you install Turbonomic in your environment, you have to complete the foll
 4. At this point the automated deployment installation starts and it can take up to 30 mins. You only need to watch the progress.
 
 5. At the end of the process, type **kubectl get pods** and hit enter. You have to see all the pods up and runnning.
+
+![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/05_Get_pods.png)
 
 ## Optional
 You can install an optional reporting module based on Grafana and build your own reports.
@@ -74,9 +80,14 @@ You can install an optional reporting module based on Grafana and build your own
 
 
 ## Turbonomic Console
-1. Open your browser and enter **http://_Turbonomic ip address_ and hit enter
+1. Open your browser and enter **http://_Turbonomic ip address_** and hit enter
 2. In the Welcome page, enter a new password for the administrator account. This password is different from the root and turbo users.
+
+![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/06_Welcome_screen.png)
+
 3. Upload the license file (license.lic) provided by the IBM/Turbonomic team.
+
+![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/07_license.png)
 
 # There you go!
 Next step: Add targets and start optimizing your environments!.
