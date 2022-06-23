@@ -1,1 +1,4 @@
-Welcome to the turbo_notes wiki! These guides are notes from the field and based on the official Turbonomic documentation: Target Configuration Guide
+Welcome to the turbo_notes wiki! These guides are notes from the field and and are intended for testing purposes.
+If you need to deploy Turbonomic for production environments, please see the official Turbonomic documentation: [Target Configuration Guide and Installation Guide](https://docs.turbonomic.com/) which are bi-weekly updated.
+
+
