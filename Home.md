@@ -15,7 +15,7 @@ These guides are presented as quick reference for testing only.
 
 
 
-In the following links, you can find the most common targets for Turbonomic.
+In the following links, you can find the most common targets for Turbonomic tests.
 
 [Azure target configuration](https://github.com/lballesterosm/turbo_notes/wiki/Azure)
 
