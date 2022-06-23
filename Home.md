@@ -14,6 +14,7 @@ These guides are presented as quick reference for testing only.
 [Turbonomic Installation (on Kubernetes)](https://github.com/lballesterosm/turbo_notes/wiki/Turbonomic-on-k8s)
 
 
+
 In the following links, you can find the most common targets for Turbonomic.
 
 [Azure target configuration](https://github.com/lballesterosm/turbo_notes/wiki/Azure)
