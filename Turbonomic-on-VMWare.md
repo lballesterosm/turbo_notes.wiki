@@ -25,11 +25,20 @@ Before you install Turbonomic in your environment, you have to complete the foll
 4. Wait for the process (15 mins average)
 
 # Turbonomic configuration
-**Set Passwords**
+## Set Passwords
 1. Power on the Turbonomic virtual machine.
 2. Connect to the command console and login with **user turbo and password vmturbo**.
-3. Change the password for the user.
-* Enter the actual credential (vmturbo)
-* Enter the new credential
-* Re-enter the new credential
-4. 
+3. Change the password for the turbo user.
+> * Enter the default password (vmturbo)
+> * Enter the new credential
+> * Re-enter the new credential
+4. Change the root user password 
+5. Type **su -** and hit enter
+6. Change the password for the user.
+> * Enter the default password (vmturbo)
+> * Enter the new credential
+> * Re-enter the new credential
+
+## Network configuration
+
+
