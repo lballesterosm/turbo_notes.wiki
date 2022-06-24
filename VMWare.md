@@ -33,11 +33,11 @@ You have to repeat this process for each vCenter.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/Turbonomic_Target_list.jpg)
 
-6. In the **Choose Target Type** windows, click on **VMWare**
+6. In the **Choose Target Type** windows, click on **vCenter**
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/Target_type.png)
 
-7. Enter the IP address or FQDN for the vCenter cluster, username and password, generated before.
+7. Enter the IP address or FQDN for the vCenter cluster, username and password, generated before. If your vSphere version is 6.5RU3+, it's recommended to mark **Enable guest metrics (vSphere 6.5RU+)**, and click **ADD**.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/vCenter_Target_Configuration.png)
 
