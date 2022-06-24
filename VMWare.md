@@ -29,20 +29,22 @@ You have to repeat this process for each vCenter.
 4. At top-right, click on **New Target** button
 5. In the **Choose Target Category**, click on **Hypervisor**
 
-![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/13_Turbonomic_Target_list.jpg)
+
+
+![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/Turbonomic_Target_list.jpg)
 
 6. In the **Choose Target Type** windows, click on **VMWare**
 
-![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/14_Turbonomic_Target_Type.jpg)
+![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/Target_type.png)
 
 7. Enter the IP address or FQDN for the vCenter cluster, username and password, generated before.
 
-![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/14_Turbonomic_Azure_Target_Configuration.jpg)
+![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/vCenter_Target_Configuration.png)
 
 
 8. Wait until the validation process ends (green bar in the left) or check for errors (clicking in the arrow at the right). In case you need to edit/change this target, you can click on the name of the target and you will see the target configuration again.
 
-![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/15_Turbonomic_Azure_Target_Validation.jpg)
+![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/vCenter_Target_Validation.png)
 
 
 
