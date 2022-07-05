@@ -47,4 +47,6 @@ You have to repeat this process for each vCenter.
 ![](https://github.com/lballesterosm/turbo_notes/blob/09b620e1943dbb9f47110d36e8f25a117fc8601d/images/vCenter/vCenter_Target_Validation.png)
 
 
+## Troubleshooting
 
+If the validation process fail, you can see this link: 
