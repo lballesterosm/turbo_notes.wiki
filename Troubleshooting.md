@@ -15,7 +15,7 @@ This is a sample of success connection:
 
 This is a sample of failed connection:
 
-https://github.com/lballesterosm/turbo_notes/blob/a53b3912882bdd253e334fdd63bd0b7b774fc285/images/Troubleshooting/connectivity_test_fail.png
+![](https://github.com/lballesterosm/turbo_notes/blob/a53b3912882bdd253e334fdd63bd0b7b774fc285/images/Troubleshooting/connectivity_test_fail.png)
 
 
 
