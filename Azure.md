@@ -92,4 +92,6 @@ To add Azure as target on Turbonomic portal:
 ![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/15_Turbonomic_Azure_Target_Validation.jpg)
 
 
+## Troubleshooting
 
+If the validation process fail, you can see this link: [Troubleshooting](https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting)
