@@ -49,4 +49,4 @@ You have to repeat this process for each vCenter.
 
 ## Troubleshooting
 
-If the validation process fail, you can see this link: 
+If the validation process fail, you can see this link: [Troubleshooting](https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting)
