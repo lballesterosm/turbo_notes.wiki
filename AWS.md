@@ -56,7 +56,9 @@ To add AWS as target on the Turbonomic portal:
 
 
 
+## Troubleshooting
 
+If the validation process fail, you can see this link: [Troubleshooting](https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting)
 
 
 
