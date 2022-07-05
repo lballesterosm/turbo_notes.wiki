@@ -2,7 +2,7 @@
 This section is a working progress and will be continuously updated with the issues that i experiencied. In case you need more details, i strongly recommend check all the requirements in the official documentation.
 
 
-## Validation Error
+## Target Validation Error
 In the target validation process you can have different issues, in this list you'll see some of theses issues.
 
 ### Connectivity
