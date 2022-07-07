@@ -20,7 +20,15 @@ Before you install Turbonomic in your environment, you have to complete the foll
 * Internet access from the K8s cluster to download required files (container images and yaml files).
 
 # Installation process
-
+To install Turbonomic on K8s you have to execute the following tasks:
+1. Provision a kubernetes cluster.
+2. Create a namespaces on the K8s cluster.
+3. Create a CRD on the cluster.
+4. Create a role, role binding and a service account.
+5. Install Turbonomic operator.
+6. Add the license file.
+7. Enable Turbonomic probes. By default you will not see any target on the console so you need to enable them.
+8. Configure targets.
 
 # Turbonomic configuration
 ## Set Passwords
