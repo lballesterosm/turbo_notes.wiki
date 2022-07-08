@@ -60,7 +60,7 @@ Edit the charts_v1alpha1_xl_cr.yaml file, uncommenting the probe line deleting t
 
 For each probe enabled, you will see a new pod in the turbonomic namespace.
 
-Apply the yaml file to install the Turbonomic service.
+Apply the yaml file to deploy the Turbonomic instance.
 
 kubectl apply -f charts_v1alpha1_xl_cr.yaml -n turbonomic
 
