@@ -49,18 +49,22 @@ kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/maste
 
 
 To verify the operator installation execute
+
 kubectl get pods -n turbonomic -w
 
-Download the installation yaml file
+Download the installation yaml file using
+
 wget https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/crds/charts_v1alpha1_xl_cr.yaml
 
 Edit the charts_v1alpha1_xl_cr.yaml file, uncommenting the probe line deleting the "#" symbol at the beginning of each line, and setting "enable: true".
+
 For each probe enabled, you will see a new pod in the turbonomic namespace.
 
 Apply the yaml file to install the Turbonomic service.
+
 kubectl apply -f charts_v1alpha1_xl_cr.yaml -n turbonomic
 
-At the end of the process, type **kubectl get pods** and hit enter. You have to see all the pods up and runnning.
+At the end of the process, type **kubectl get pods** and hit enter. You have to see all the pods up and running.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/05_Get_pods.png)
 
