@@ -14,7 +14,7 @@ Before you install Turbonomic in your environment, you have to complete the foll
 > * Worker nodes: 3 nodes, 2 vCPU, 16 GB RAM, 10 GB disk each.
 > * PV: According to this link: [Storage Class Requirements · turbonomic/t8c-install Wiki (github.com)](https://github.com/turbonomic/t8c-install/wiki/Storage-Class-Requirements#persistent-volumes) you need at least 749 GB.
 > * Kubeadmin credentials on the cluster.
-* If you are installing on AKS, GKS or EKS, it's strongly recommended to configure the StorageClass as the Storage Class link mentions.
+* If you are installing on AKS, GKE or EKS, it's strongly recommended to configure the StorageClass as the Storage Class link mentions.
 * Network access from you computer to the Turbonomic IP address (web console) through 80 and 443 TCP ports.
 * Network access from the Turbonomic kubernetes cluster ip address to the targets as needed.
 * Internet access from the K8s cluster to download required files (container images and yaml files).
@@ -30,8 +30,14 @@ To install Turbonomic on K8s you have to execute the following tasks:
 7. Enable Turbonomic probes. By default you will not see any target on the console so you need to enable them.
 8. Configure targets.
 
-# Turbonomic configuration
-## Set Passwords
+## Installation commands
+To facilitate the installation process i resumed all the commands to execute the steps above.
+Login to the kubernetes cluster using a command console.
+In the command console execute the following commands:
+
+kubectl create namespace turbonomic
+
+
 1. Power on the Turbonomic virtual machine.
 2. Connect to the command console and login with **user turbo and password vmturbo**.
 3. Change the password for the turbo user.
