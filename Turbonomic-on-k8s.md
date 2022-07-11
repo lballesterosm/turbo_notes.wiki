@@ -37,25 +37,25 @@ In the command console execute the following commands:
 
     kubectl create namespace turbonomic
 
-`kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/config/crd/bases/charts.helm.k8s.io_xls.yaml`
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/config/crd/bases/charts.helm.k8s.io_xls.yaml
 
-`kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/service_account.yaml -n turbonomic`
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/service_account.yaml -n turbonomic
 
-`kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/role.yaml -n turbonomic`
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/role.yaml -n turbonomic
 
-`kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/role_binding.yaml -n turbonomic`
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/role_binding.yaml -n turbonomic
 
-`kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/operator.yaml -n turbonomic`
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/operator.yaml -n turbonomic
 
 
 
 To verify the operator installation execute
 
-kubectl get pods -n turbonomic -w
+    kubectl get pods -n turbonomic -w
 
 Download the installation yaml file using
 
-wget https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/crds/charts_v1alpha1_xl_cr.yaml
+    wget https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/crds/charts_v1alpha1_xl_cr.yaml
 
 Edit the charts_v1alpha1_xl_cr.yaml file, uncommenting the probe line deleting the "#" symbol at the beginning of each line, and setting "enable: true".
 
@@ -63,7 +63,7 @@ For each probe enabled, you will see a new pod in the turbonomic namespace.
 
 Apply the yaml file to deploy the Turbonomic instance.
 
-kubectl apply -f charts_v1alpha1_xl_cr.yaml -n turbonomic
+    kubectl apply -f charts_v1alpha1_xl_cr.yaml -n turbonomic
 
 At the end of the process, type **kubectl get pods** and hit enter. You have to see all the pods up and running.
 
