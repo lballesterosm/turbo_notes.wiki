@@ -78,8 +78,13 @@ Enabled
     aws:
       enabled: true
 
+Please remember that each enabled probe (pod) needs compute resource to work, so it's recommended just necessary pods.
 
-For each probe enabled, you will see a new pod in the turbonomic namespace.
+For each probe enabled, you will see a new "mediation" pod in the turbonomic namespace.
+
+    mediation-aws-5cdcc59b8-w8gbk                       1/1     Running   0               2m16s
+
+If
 
 Apply the yaml file to deploy the Turbonomic instance.
 
