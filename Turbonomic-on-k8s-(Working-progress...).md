@@ -32,8 +32,10 @@ To install Turbonomic on K8s you have to execute the following tasks:
 
 ## Installation commands
 To facilitate the installation process i resumed all the commands to execute the steps above.
-Login to the kubernetes cluster using a command console.
-In the command console execute the following commands:
+
+1. Login to the kubernetes cluster using a command console.
+
+2. In the command console execute the following commands:
 
     kubectl create namespace turbonomic
 
@@ -53,11 +55,29 @@ To verify the operator installation execute
 
     kubectl get pods -n turbonomic -w
 
+At this point, you can see 1 pod in running state before to continue.
+
+    t8c-operator-7488ff7cd-sqjvj                        1/1     Running   0               23m
+ 
+
 Download the installation yaml file using
 
     wget https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/crds/charts_v1alpha1_xl_cr.yaml
 
 Edit the charts_v1alpha1_xl_cr.yaml file, uncommenting the probe line deleting the "#" symbol at the beginning of each line, and setting "enable: true".
+
+These are example lines:
+
+Disabled
+
+    # aws:
+    #  enabled: true
+
+Enabled
+
+    aws:
+      enabled: true
+
 
 For each probe enabled, you will see a new pod in the turbonomic namespace.
 
