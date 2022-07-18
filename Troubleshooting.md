@@ -2,6 +2,11 @@
 This section is a working progress and will be continuously updated with the issues that I experienced. In case you need more details, I strongly recommend check all the requirements in the official documentation.
 
 ## Installation
+### You cannot login to the turbonomic command console using turbo user credentials.
+This note apply for installation using OVA.
+The default credentials for turbo user is vmturbo. The first time, the system prompts for password change. Be careful because the keyboard is set by default in English language, so it's a very common issue type a password "thinking in spanish or Portuguese language and writing in English".
+To avoid this issue, ensure you are using the right characters.
+
 ### Zookeeper and Kafka pods keep in Crashloopback error when installing on Kubernetes.
 Be sure you are using a block storage default storage class or specify a block storage SC in the yaml file. In this example, i'll be using Kubernetes on IBM Cloud (IKS).
 
