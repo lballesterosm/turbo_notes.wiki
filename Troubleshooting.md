@@ -25,13 +25,37 @@ to change the default file storage class to a block storage class:
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/467897d4f6bc92e83dd22b7e6edc473e72dc90cc/images/Troubleshooting/change%20to%20block%20SC.png)
 
-Restart all turbonomic pods using: kubectl delete pods --all --grace-period=0 --force -n turbonomic
+**OR**
 
 If you don't want to change the default SC on the cluster, you can set it in the spec section on the charts_v1alpha1_xl_cr.yaml file.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/467897d4f6bc92e83dd22b7e6edc473e72dc90cc/images/Troubleshooting/sc_in_the_yaml_file.png)
 
-After change the yaml file, restart all turbonomic pods using: kubectl delete pods --all --grace-period=0 --force -n turbonomic
+
+Restart all turbonomic pods using: 
+
+    kubectl delete -f charts_v1alpha1_xl_cr.yaml -n turbonomic
+
+    kubectl delete -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/config/crd/bases/charts.helm.k8s.io_xls.yaml
+
+    kubectl delete -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/operator.yaml -n turbonomic
+
+
+Verify that all the pods are deleted
+
+    kubectl get pods -n turbonomic
+
+re-deploy using
+
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/config/crd/bases/charts.helm.k8s.io_xls.yaml
+
+    kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/operator.yaml -n turbonomic
+
+    kubectl apply -f charts_v1alpha1_xl_cr.yaml -n turbonomic
+
+Verify that all the pods are running
+
+    kubectl get pods -n turbonomic -w
 
 
 
