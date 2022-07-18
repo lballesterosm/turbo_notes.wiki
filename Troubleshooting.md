@@ -1,4 +1,5 @@
 #Troubleshooting
+
 This section is a working progress and will be continuously updated with the issues that I experienced. In case you need more details, I strongly recommend check all the requirements in the official documentation.
 
 ## Installation
