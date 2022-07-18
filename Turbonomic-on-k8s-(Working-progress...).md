@@ -113,3 +113,7 @@ At the end of the process, type **kubectl get pods** and hit enter. You have to 
 
 # There you go!
 Next step: Add targets and start optimizing your environments!.
+
+If you have some issues, this section may help you: https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting
+
+
