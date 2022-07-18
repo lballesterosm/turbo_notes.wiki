@@ -92,5 +92,7 @@ You can install an optional reporting module based on Grafana and build your own
 # There you go!
 Next step: Add targets and start optimizing your environments!.
 
+# Troubleshooting
+Please go to [Troubleshooting](https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting)
 
 
