@@ -1,11 +1,40 @@
 #Troubleshooting
-This section is a working progress and will be continuously updated with the issues that i experiencied. In case you need more details, i strongly recommend check all the requirements in the official documentation.
+This section is a working progress and will be continuously updated with the issues that I experienced. In case you need more details, I strongly recommend check all the requirements in the official documentation.
+
+## Installation
+### Zookeeper and Kafka pods keep in Crashloopback error when installing on Kubernetes.
+Be sure you are using a block storage default storage class or specify a block storage SC in the yaml file. In this example, i'll be using Kubernetes on IBM Cloud (IKS).
+
+To know what is the default storage class in your kubernetes cluster:
+
+    kubectl get sc
+
+you can see an image like this
+
+![](https://github.com/lballesterosm/turbo_notes/blob/467897d4f6bc92e83dd22b7e6edc473e72dc90cc/images/Troubleshooting/file-storage-class-default.png)
+
+to change the default file storage class to a block storage class:
+
+    kubectl patch storageclass ibmc-file-gold -p '{"metadata": {"annotations":{"storageclass.kubernetes.io/is-default-class":"false"}}}'
+
+    kubectl patch storageclass ibmc-block-gold -p '{"metadata": {"annotations":{"storageclass.kubernetes.io/is-default-class":"true"}}}'
+
+![](https://github.com/lballesterosm/turbo_notes/blob/467897d4f6bc92e83dd22b7e6edc473e72dc90cc/images/Troubleshooting/change%20to%20block%20SC.png)
+
+Restart all turbonomic pods using: kubectl delete pods --all --grace-period=0 --force -n turbonomic
+
+If you don't want to change the default SC on the cluster, you can set it in the spec section on the charts_v1alpha1_xl_cr.yaml file.
+
+![](https://github.com/lballesterosm/turbo_notes/blob/467897d4f6bc92e83dd22b7e6edc473e72dc90cc/images/Troubleshooting/sc_in_the_yaml_file.png)
+
+After change the yaml file, restart all turbonomic pods using: kubectl delete pods --all --grace-period=0 --force -n turbonomic
 
 
-## Target Validation Error
+
+## Targets 
 In the target validation process you can have different issues, in this list you'll see some of theses issues.
 
-### Connectivity
+### Connectivity Validation Error
 A common issue is the communication between the Turbonomic server to the target in case you have firewall between them. To validate if the ports are open, you can use nc (as telnet is not enabled in the Turbonomic OVA) from the Turbonomic server to the target ip address or fqdn.
 Use **nc -vz "target ip address" "port"**, if the communication is enabled, you will have a "connected" message, if not, you can see time outs or other similar messages.
 
@@ -15,11 +44,11 @@ To test the connectivity:
 You can see the required port in the "requirements" section of each target in this site or in the official documentation: [Port Configuration](https://docs.turbonomic.com/docApp/doc/index.html?config=UG_Pnt#!/Latest/_Target_Configuration_Topics/TargetsAppendix_Port_Configuration.xml)
 
 
-This is a sample of success connection:
+This is a sample of **success connection**:
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/a53b3912882bdd253e334fdd63bd0b7b774fc285/images/Troubleshooting/connectivity_test_success.png)
 
-This is a sample of failed connection:
+This is a sample of **failed connection**:
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/a53b3912882bdd253e334fdd63bd0b7b774fc285/images/Troubleshooting/connectivity_test_fail.png)
 
