@@ -42,7 +42,7 @@ To facilitate the installation process i resumed all the commands to execute the
 
 2. In the command console execute the following commands:
 
-`    kubectl create namespace turbonomic`
+    `kubectl create namespace turbonomic`
 
     `kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/service_account.yaml -n turbonomic`
 
@@ -62,7 +62,7 @@ To verify the operator installation execute
 
 At this point, you can see 1 pod in running state before to continue.
 
-    t8c-operator-7488ff7cd-sqjvj                        1/1     Running   0               23m
+    **t8c-operator-7488ff7cd-sqjvj                        1/1     Running   0               23m**
  
 
 Download the installation yaml file using
@@ -87,13 +87,14 @@ Please remember that each enabled probe (pod) needs compute resource to work, so
 
 For each probe enabled, you will see a new "mediation" pod in the turbonomic namespace.
 
-    mediation-aws-5cdcc59b8-w8gbk                       1/1     Running   0               2m16s
+    **mediation-aws-5cdcc59b8-w8gbk                       1/1     Running   0               2m16s**
 
-If
 
 Apply the yaml file to deploy the Turbonomic instance.
 
     kubectl apply -f charts_v1alpha1_xl_cr.yaml -n turbonomic
+
+If you forgot to enable probes before the Turbonomic deployment, you can do it after the deployment process just enabling the probes on the yaml file and executing the same command.
 
 At the end of the process, type **kubectl get pods** and hit enter. You have to see all the pods up and running.
 
