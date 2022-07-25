@@ -106,7 +106,7 @@ In the command line console execute: kubectl -n turbonomic get svc
 
 By default, Turbonomic on Kubernetes, uses the same ip address that nginx External IP.
 
-
+![](https://github.com/lballesterosm/turbo_notes/blob/3e29bf58c061bcab7fe226bcb3ac54e179dec793/images/Turbonomic_Installation/ip_turbonomic_k8s.png)
 
 1. Open your browser and enter **http://_Turbonomic ip address_** and hit enter
 2. In the Welcome page, enter a new password for the administrator account. This password is different from the root and turbo users.
