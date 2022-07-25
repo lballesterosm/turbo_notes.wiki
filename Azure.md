@@ -3,7 +3,13 @@
 To add Azure as target, you need to complete the following requisites:
 * To have administrator credentials over the Azure Subscriptions.
 * Administrator access over Turbonomic platform.
-* Communication through 80, 443 TCP port bidirectional from Turbonomic server to Azure URLs.
+* Communication through 80, 443 TCP port bidirectional from Turbonomic server to Internet or specific Azure URLs:
+> * ratecard.azure-api.net
+> * management.core.windows.net
+> * management.azure.com
+> * login.microsoftonline.com
+> * ratecard.blob.core.windows.net
+> * api.loganalytics.io
 
 
 ## Get the tenant ID:
