@@ -113,7 +113,7 @@ By default, Turbonomic on Kubernetes, uses the same ip address that nginx Extern
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/06_Welcome_screen.png)
 
-3. Upload the license file (license.lic) provided by the IBM/Turbonomic team.
+3. Upload the license file (license.lic) provided by the IBM/Turbonomic team and click on the save button.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/412a2665986d03bd5c89ada1b275716434a588f2/images/Turbonomic_Installation/07_license.png)
 
