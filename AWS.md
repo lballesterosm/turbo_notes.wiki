@@ -2,7 +2,25 @@
 To add AWS as target, you need to complete the following requisites:
 * Administrator credentials on the AWS portal.
 * Administrator access on Turbonomic platform.
-* Communication through 80, 443 TCP port bidirectional from Turbonomic server to AWS URLs.
+* Communication through 80, 443 TCP port bidirectional from Turbonomic server to Internet or specific AWS URLs:
+> * autoscaling.{region-id}.amazonaws.com
+> * {bucket-name}.s3.{region-containing-report}.amazonaws.com
+> * monitoring.{region-id}.amazonaws.com
+> * events.{region-id}.amazonaws.com
+> * logs.{region-id}.amazonaws.com
+> * ce.us-east-1.amazonaws.com
+> * ec2.{region-id}.amazonaws.com
+> * elasticloadbalancing.{region-id}.amazonaws.com
+> * iam.amazonaws.com
+> * organizations.{region-id}.amazonaws.com
+> * pi.{region-id}.amazonaws.com
+> * pricing.us-east-1.amazonaws.com
+> * rds.{region-id}.amazonaws.com
+> * resource-groups.{region-id}.amazonaws.com
+> * savingsplans.amazonaws.com
+> * servicecatalog.{region-id}.amazonaws.com
+> * s3.{region-id}.amazonaws.com
+> * storagegateway.{region-id}.amazonaws.com
 
 
 # To add AWS as target
