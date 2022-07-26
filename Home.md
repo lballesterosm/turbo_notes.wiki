@@ -29,3 +29,5 @@ In the following links, you can find the most common targets for Turbonomic test
 [Azure target configuration](https://github.com/lballesterosm/turbo_notes/wiki/Azure)
 
 [AWS target configuration](https://github.com/lballesterosm/turbo_notes/wiki/AWS)
+
+[GCP target configuration](https://github.com/lballesterosm/turbo_notes/wiki/GCP)
