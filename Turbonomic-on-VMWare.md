@@ -78,6 +78,7 @@ You can install an optional reporting module based on Grafana and build your own
 3. Type **./enable_reporting.py** and hit enter.
 4. Type the admin password.
 5. Type the DB password.
+6. Wait for the process end.
 
 
 ## Turbonomic Console
