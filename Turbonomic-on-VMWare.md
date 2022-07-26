@@ -63,7 +63,8 @@ Before you install Turbonomic in your environment, you have to complete the foll
 1. Access to the command line console as root.
 2. Type **cd /opt/local/bin** and hit enter.
 3. Type **./tc8Install.sh** and hit enter.
-4. At this point the automated deployment installation starts and it can take up to 30 mins. You only need to watch the progress.
+4. In the line **Have you rum the ipsetup script to setup networking yet?**, type **y**.
+5. At this point the automated deployment installation starts and it can take up to 30 mins. You only need to watch the progress.
 
 5. At the end of the process, type **kubectl get pods** and hit enter. You have to see all the pods up and runnning.
 
