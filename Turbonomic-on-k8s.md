@@ -41,6 +41,7 @@ To facilitate the installation process i resumed all the commands to execute the
 2. In the command console execute the following commands:
 
     kubectl create namespace turbonomic
+
     kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/service_account.yaml -n turbonomic
     
     kubectl create -f https://raw.githubusercontent.com/turbonomic/t8c-install/master/operator/deploy/role.yaml -n turbonomic
