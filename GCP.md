@@ -81,6 +81,23 @@ To add GCP as target, you need to complete the following requisites:
 1. Login on the GCP portal with administrator rights.
 2. Select your Organisation in the combo box.
 3. In the left side, click on **IAM & Admin** and then click on **IAM**
+4. Click on the **Add** button and type:
+> New principals: "service account e-mail"
+> Role: Billing Account Viewer
+5. Click on the **Save** button.
+
+### Setup Billing
+1. Login on the GCP portal with administrator rights.
+2. Select your Organisation in the combo box.
+3. In the left side, click on **Billing** -> **Billing export**
+4. Under each section click on EDIT SETTINGS, make sure you have the Project you created selected, then create a new Data set if there isn’t one to use and select it for use.
+
+**Note:**
+
+> Data set needs to be created in the US region.
+> Wait at least one hour before to configure the GCP target on Turbonomic.
+
+
 
 
 
