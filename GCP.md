@@ -1,8 +1,11 @@
 # Working Progress....
 
 ## Requirements
-
-
+To add GCP as target, you need to complete the following requisites:
+* Administrator rights on the GCP portal/Organisation.
+* Administrator access on Turbonomic platform.
+* Communication through 80, 443 TCP port bidirectional from Turbonomic server to Internet or specific GCP URLs:
+> * 
 
 
 
