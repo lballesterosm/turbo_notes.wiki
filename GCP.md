@@ -40,8 +40,51 @@ To add GCP as target, you need to complete the following requisites:
 
 ### Custom Role
 1. Login on the GCP portal with administrator rights.
-2. Select a project in the combo box.
+2. Select your Organisation in the combo box.
 3. In the left side, click on **IAM & Admin** and then click on **Roles**.
+4. In **Create Role** enter:
+> Title: Turbonomic Custom Role
+> ID: TurboCustomReaderRole
+> Role Launch State: General Availability
+5. Click on **Add Permissions**
+6. Search and mark the following permissions:
+> * bigquery.jobs.create
+> * bigquery.tables.get
+> * bigquery.tables.getData
+> * bigquery.tables.list
+> * billing.account.list
+> * billing.resourceAssociations.list
+> * compute.commitments.list
+> * compute.diskTypes.list
+> * compute.disks.get
+> * compute.disks.list
+> * compute.instanceGroupManagers.get
+> * compute.instanceGroupManagers.list
+> * compute.instances.get
+> * compute.instances.list
+> * compute.machineTypes.get
+> * compute.machineTypes.list
+> * compute.regions.list
+> * compute.zones.list
+> * logging.views.list
+> * logging.views.get
+> * monitoring.services.get
+> * monitoring.services.list
+> * monitoring.timeSeries.list
+> * resourcemanager.folders.get
+> * resourcemanager.folders.list
+> * resourcemanager.organizations.get
+> * resourcemanager.projects.get
+> * resourcemanager.projects.list
+
+### Role Assignement
+1. Login on the GCP portal with administrator rights.
+2. Select your Organisation in the combo box.
+3. In the left side, click on **IAM & Admin** and then click on **IAM**
+
+
+
+
 
 
 
