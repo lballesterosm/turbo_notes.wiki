@@ -23,16 +23,16 @@
 3. In the left side, click on **IAM & Admin** and then click on **Service Account**.
 4. In the **Service account name** type **svc-turbonomic** and then click in **Done**.
 
-**Important**
+> **Important**
 
-Copy the email address of the service account, as we will need that in a later step.
+> Copy the email address of the service account, as we will need that in a later step.
 
 
 5.  Click on the Service Account email address, click the KEYS tab, Add Key, select JSON, click CREATE
 
-**Important:** 
+> **Important:** 
 
-This will automatically download a JSON file to your system.  We will need this in a later step for targeting
+> This will automatically download a JSON file to your system.  We will need this in a later step for targeting
 
 ### Custom Role
 1. Login on the GCP portal with administrator rights.
