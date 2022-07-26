@@ -97,6 +97,40 @@ To add GCP as target, you need to complete the following requisites:
 > Data set needs to be created in the US region.
 > Wait at least one hour before to configure the GCP target on Turbonomic.
 
+# Turbonomic GCP target configuration
+To add GCP as target on Turbonomic portal:
+
+1. Login to the Turbonomic portal, using admin credentials.
+2. In the left side, click on **Settings**
+
+![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/11_Turbonomic_Settings.jpg)
+
+3. In the **Turbonomic Settings Windows**, clic on **Target Configuration**
+
+![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/12_Turbonomic_Settings_Window.jpg)
+
+4. At top-right, click on **New Target** button
+5. In the **Choose Target Category**, click on Public Cloud
+
+![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/13_Turbonomic_Target_list.jpg)
+
+6. In the **Choose Target Type** windows, click on **GCP**
+7. Enter the Display Name and JSON content of the service account.
+8. At top-right, click on **New Target** button
+9. In the **Choose Target Category**, click on Public Cloud
+
+![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/13_Turbonomic_Target_list.jpg)
+
+10. In the **Choose Target Type** windows, click on **GCP Billing**
+11. Enter the Display Name and JSON content of the service account.
+12. Wait until the validation process ends (green bar in the left) or check for errors (clicking in the arrow at the right). In case you need to edit/change this target, you can click on the name of the target and you will see the target configuration again.
+
+![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/15_Turbonomic_Azure_Target_Validation.jpg)
+
+
+## Troubleshooting
+
+If the validation process fail, you can see this link: [Troubleshooting](https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting)
 
 
 
