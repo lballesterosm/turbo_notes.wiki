@@ -1,5 +1,3 @@
-# Working progress...
-
 # Notes
 * This guide is not considering the installation process of kubernetes.
 * The installation process on Openshift may be different, so please visit the official guidance: https://github.com/turbonomic/t8c-install/wiki/1.-Turbonomic-MultiNode-Deployment-Overview.
