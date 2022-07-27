@@ -1,9 +1,11 @@
 To monitor Kubernetes or Openshift clusters you have to deploy 1 pod per cluster called KubeTurbo. The official documentation is in this site: [KubeTurbo](https://github.com/turbonomic/kubeturbo).
 KubeTurbo has three deployment methods (Helm, YAML and Operator), in this guide i'll be writing only the YAML option.
-Check all the requirements in this site: [Kubeturbo Requirements](https://github.com/turbonomic/kubeturbo/wiki/Prerequisites)
-If you want to deploy kubeturbo in Openshift 4.x+ it's recommended use Operators: [KubeTurbo Operator](https://github.com/turbonomic/kubeturbo/wiki/OpenShift-Operator-Hub-Details)
+
+If you want to deploy kubeturbo on Openshift 4.x+ for production, it's recommended use Operators: [KubeTurbo Operator](https://github.com/turbonomic/kubeturbo/wiki/OpenShift-Operator-Hub-Details)
 
 ## Requirements
+Check all the requirements in this site: [Kubeturbo Requirements](https://github.com/turbonomic/kubeturbo/wiki/Prerequisites).
+
 To use KubeTurbo you need the following requisites:
 * Service Account with administrator rights on the Turbonomic platform.
 * Cluster admin rights on the kubernetes or Openshift cluster.
