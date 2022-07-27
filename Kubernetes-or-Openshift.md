@@ -82,3 +82,11 @@ to monitor the deployment process, execute kubectl -n turbo get pods -w
 
 At the end of the process, you will see something like this:
 ![image](https://user-images.githubusercontent.com/61248571/181134565-c9239b34-bdfa-4d10-a44a-c988c2186589.png)
+
+After few seconds, you can see the new target on the Turbonomic web console.
+
+![image](https://user-images.githubusercontent.com/61248571/181146728-cfe067c4-b2ae-4922-bb2b-a8baf451944a.png)
+
+
+
+
