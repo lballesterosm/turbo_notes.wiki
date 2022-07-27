@@ -88,5 +88,8 @@ After few seconds, you can see the new target on the Turbonomic web console.
 ![image](https://user-images.githubusercontent.com/61248571/181146728-cfe067c4-b2ae-4922-bb2b-a8baf451944a.png)
 
 
+## Troubleshooting
+
+If the validation process fail, you can see this link: [Troubleshooting](https://github.com/lballesterosm/turbo_notes/wiki/Troubleshooting)
 
 
