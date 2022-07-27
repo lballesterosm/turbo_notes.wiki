@@ -88,7 +88,7 @@ To upgrade the probe:
 
 1. Download the kubeturbo deployment file:
     
-    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step5_turbo_kubeturboDeploy.yaml
+`wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step5_turbo_kubeturboDeploy.yaml`
     
 2. Modify the line with the image version, according to the version of your Turbonomic server. In this case 8.5.4.
 
@@ -96,7 +96,7 @@ To upgrade the probe:
 
 3. Save the yaml file, and apply the changes:
     
-    kubectl -n turbo apply -f step5_turbo_kubeturboDeploy.yaml
+`kubectl -n turbo apply -f step5_turbo_kubeturboDeploy.yaml`
     
 4. Verify that your target is in green state.
 
