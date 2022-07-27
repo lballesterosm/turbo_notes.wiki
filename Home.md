@@ -31,3 +31,5 @@ In the following links, you can find the most common targets for Turbonomic test
 [AWS target configuration](https://github.com/lballesterosm/turbo_notes/wiki/AWS)
 
 [GCP target configuration](https://github.com/lballesterosm/turbo_notes/wiki/GCP)
+
+[Kubernetes or Openshift](https://github.com/lballesterosm/turbo_notes/wiki/Kubernetes-or-Openshift)
