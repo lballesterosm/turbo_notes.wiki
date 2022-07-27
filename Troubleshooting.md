@@ -81,5 +81,25 @@ This is a sample of **failed connection**:
 ![](https://github.com/lballesterosm/turbo_notes/blob/a53b3912882bdd253e334fdd63bd0b7b774fc285/images/Troubleshooting/connectivity_test_fail.png)
 
 
+### Kubernetes target validation warning: Probe version is not current, please upgrade to version...
+This warning may indicate that you are using an old version of the kubeturbo image, because you didn't change the YAML files or because you upgraded your Turbonomic server.
+
+To upgrade the probe:
+
+1. Download the kubeturbo deployment file:
+
+    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step5_turbo_kubeturboDeploy.yaml
+
+2. Modify the line with the image version, according to the version of your Turbonomic server. In this case 8.5.4.
+
+![image](https://user-images.githubusercontent.com/61248571/181147720-c30970a2-fa05-4f85-9c28-7c6aa9cb2cbc.png)
+
+3. Save the yaml file, and apply the changes:
+
+    kubectl -n turbo apply -f step5_turbo_kubeturboDeploy.yaml
+
+4. Verify that your target is in green state.
+
+![image](https://user-images.githubusercontent.com/61248571/181147947-e22ae97a-4f3d-4279-9c61-6cb750e59710.png)
 
 
