@@ -82,5 +82,5 @@ Execute the following commands
 to monitor the deployment process, execute kubectl -n turbo get pods -w
 ![image](https://user-images.githubusercontent.com/61248571/181134525-da2f9d76-9ad9-4683-b7fd-8ab8a79bb7d1.png)
 
-At the end of the process, you will see something like:
+At the end of the process, you will see something like this:
 ![image](https://user-images.githubusercontent.com/61248571/181134565-c9239b34-bdfa-4d10-a44a-c988c2186589.png)
