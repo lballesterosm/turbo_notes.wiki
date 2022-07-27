@@ -39,15 +39,23 @@ Download the required YAML files. You will use these files to create:
 To download the YAML files:
 In a command line console:
     mkdir kubeturbo
+    
     cd kubeturbo
+    
     wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step1_turbo_namespace.yaml
+    
     wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step2_turbo_serviceAccount_sample.yaml
+    
     wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step3_turbo_serviceAccountRoleBinding_admin_sample.yaml
+    
     wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step4_turbo_configMap_sample.yaml
+    
     wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step5_turbo_kubeturboDeploy.yaml
 
 Modify the step4_turbo_configMap_sample.yaml file with your parameters
+
     vi step4_turbo_configMap_sample.yaml
+
 Modify:
 > * TurboServer: modify the IP address with the IP address of your Turbonomic server.
 > * opsManagerUserName: k8sturbo
@@ -57,7 +65,9 @@ Modify:
 ![image](https://user-images.githubusercontent.com/61248571/181133937-2c5ff3a7-1b81-42c8-8ebf-725ffbd7adb4.png)
 
 Modify the step5_turbo_kubeturboDeploy.yaml file with your Turbonomic version
+
     vi step5_turbo_kubeturboDeploy.yaml
+
 ![image](https://user-images.githubusercontent.com/61248571/181134079-eb0086e8-0e8c-4b34-a110-f91fcff54b78.png)
 
 
