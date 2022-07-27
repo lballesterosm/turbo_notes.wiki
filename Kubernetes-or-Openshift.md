@@ -1,5 +1,3 @@
-Working Progress...
-
 To monitor Kubernetes or Openshift clusters you have to deploy 1 pod per cluster called KubeTurbo. The official documentation is in this site: [KubeTurbo](https://github.com/turbonomic/kubeturbo).
 KubeTurbo has three deployment methods (Helm, YAML and Operator), in this guide i'll be writing only the YAML option.
 
