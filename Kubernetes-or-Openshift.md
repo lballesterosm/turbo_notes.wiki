@@ -77,9 +77,9 @@ Modify the step5_turbo_kubeturboDeploy.yaml file with your Turbonomic version
 Execute the following commands
 
     kubectl apply -f step1_turbo_namespace.yaml
-    kubectl apply -f step2_turbo_serviceAccount_sample.yaml
-    kubectl apply -f step3_turbo_serviceAccountRoleBinding_admin_sample.yaml 
-    kubectl -n turbo apply -f step4_turbo_configMap_sample.yam
+    kubectl -n turbo apply -f step2_turbo_serviceAccount_sample.yaml
+    kubectl -n turbo apply -f step3_turbo_serviceAccountRoleBinding_admin_sample.yaml 
+    kubectl -n turbo apply -f step4_turbo_configMap_sample.yaml
     kubectl -n turbo apply -f step5_turbo_kubeturboDeploy.yaml
 
 to monitor the deployment process, execute kubectl -n turbo get pods -w
