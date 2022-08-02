@@ -45,15 +45,15 @@ In a command line console:
     
     cd kubeturbo
     
-    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step1_turbo_namespace.yaml
+    wget https://raw.githubusercontent.com/turbonomic/kubeturbo/master/deploy/kubeturbo_yamls/step1_turbo_namespace.yaml
     
-    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step2_turbo_serviceAccount_sample.yaml
+    wget https://raw.githubusercontent.com/turbonomic/kubeturbo/master/deploy/kubeturbo_yamls/step2_turbo_serviceAccount_sample.yaml
     
-    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step3_turbo_serviceAccountRoleBinding_admin_sample.yaml
+    wget https://raw.githubusercontent.com/turbonomic/kubeturbo/master/deploy/kubeturbo_yamls/step3_turbo_serviceAccountRoleBinding_admin_sample.yaml
     
-    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step4_turbo_configMap_sample.yaml
+    wget https://raw.githubusercontent.com/turbonomic/kubeturbo/master/deploy/kubeturbo_yamls/step4_turbo_configMap_sample.yaml
     
-    wget https://github.com/turbonomic/kubeturbo/blob/master/deploy/kubeturbo_yamls/step5_turbo_kubeturboDeploy.yaml
+    wget https://raw.githubusercontent.com/turbonomic/kubeturbo/master/deploy/kubeturbo_yamls/step5_turbo_kubeturboDeploy.yaml
 
 Modify the step4_turbo_configMap_sample.yaml file with your parameters
 
