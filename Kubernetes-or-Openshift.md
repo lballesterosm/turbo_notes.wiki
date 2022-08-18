@@ -1,14 +1,14 @@
-To monitor Kubernetes or Openshift clusters you have to deploy 1 pod per cluster called KubeTurbo. The official documentation is in this site: [KubeTurbo](https://github.com/turbonomic/kubeturbo).
-KubeTurbo has three deployment methods (Helm, YAML and Operator), in this guide i'll be writing only the YAML option.
+To monitor Kubernetes or Openshift clusters you have to deploy 1 pod per cluster which is called KubeTurbo. The official documentation is in this site: [KubeTurbo](https://github.com/turbonomic/kubeturbo).
+KubeTurbo has three deployment methods (Helm, YAML and Operator), in this guide i'll be describing only the YAML option.
 
 If you want to deploy kubeturbo on Openshift 4.x+ for production, it's recommended use Operators: [KubeTurbo Operator](https://github.com/turbonomic/kubeturbo/wiki/OpenShift-Operator-Hub-Details)
 
 ## Requirements
 Check all the requirements in this site: [Kubeturbo Requirements](https://github.com/turbonomic/kubeturbo/wiki/Prerequisites).
 
-To use KubeTurbo you need the following requisites:
+To use KubeTurbo you need at least the following requisites:
 * Service Account with administrator rights on the Turbonomic platform.
-* Cluster admin rights on the kubernetes or Openshift cluster.
+* Cluster admin rights on the kubernetes or Openshift cluster to create objects such as service account, role, namespace, pod, etc.
 * Communication through 443 TCP port from the Kubernetes cluster Worker nodes to the Turbonomic server IP address.
 
 ### Turbonomic Service Account
@@ -62,7 +62,7 @@ Modify the step4_turbo_configMap_sample.yaml file with your parameters
 Modify:
 > * TurboServer: modify the IP address with the IP address of your Turbonomic server.
 > * opsManagerUserName: k8sturbo
-> * opsManagerPassword: "the k8sturbo password"
+> * opsManagerPassword: "the k8sturbo password". Please consider using secrets for production deployments.
 > * targetName: "the name of you kubernetes cluster, i.e: prod-web-banking"
 
 ![image](https://user-images.githubusercontent.com/61248571/181133937-2c5ff3a7-1b81-42c8-8ebf-725ffbd7adb4.png)
