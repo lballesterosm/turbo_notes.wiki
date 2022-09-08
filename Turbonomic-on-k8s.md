@@ -13,13 +13,13 @@ Before you install Turbonomic in your environment, you have to complete the foll
 > * PV: According to this link: [Storage Class Requirements · turbonomic/t8c-install Wiki (github.com)](https://github.com/turbonomic/t8c-install/wiki/Storage-Class-Requirements#persistent-volumes) you need at least 749 GB.
 > * Turbonomic uses the default StorageClass or you can specify SC in the charts_v1alpha1_xl_cr.yaml file. This StorageClass must be a Block StorageClass, ie: ibmc-block-gold.
 > * Kubeadmin credentials on the cluster.
-* If you are installing on AKS, GKE or EKS, it's strongly recommended to configure the StorageClass as the Storage Class link mentions. If you are using IBM Cloud it is recommended to use IKS version 1.24+ and set ibmc-blobk-gold as default storageclass.
+* If you are installing on AKS, GKE or EKS, it's strongly recommended to configure the StorageClass as the Storage Class link mentions. If you are using IBM Cloud it is recommended to use IKS version 1.24+ and set ibmc-block-gold as default storageclass.
 * Network access from you computer to the Turbonomic IP address (web console) through 80 and 443 TCP ports.
 * Network access from the Turbonomic kubernetes cluster ip address to the targets as needed.
 * Internet access from the K8s cluster to download required files (container images and yaml files).
 
 **Note**
-To set the default storageclass you can use this link: https://kubernetes.io/docs/tasks/administer-cluster/change-default-storage-class/``
+To set the default storageclass you can use this link: https://kubernetes.io/docs/tasks/administer-cluster/change-default-storage-class/
 
 
 # Installation process
