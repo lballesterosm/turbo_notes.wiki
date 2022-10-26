@@ -1,4 +1,6 @@
 # To add Azure as target
+Adding Azure as target makes possible to obtain recommendations about the infrastructure and the costs. It strongly recommended to add Enterprise Agreement as target as well.
+
 ## Requirements
 To add Azure as target, you need to complete the following requisites:
 * To have administrator credentials over the Azure Subscriptions.
@@ -10,6 +12,7 @@ To add Azure as target, you need to complete the following requisites:
 > * login.microsoftonline.com
 > * ratecard.blob.core.windows.net
 > * api.loganalytics.io
+> * consumption.azure.com
 
 
 ## Get the tenant ID:
@@ -96,6 +99,10 @@ To add Azure as target on Turbonomic portal:
 8. Wait until the validation process ends (green bar in the left) or check for errors (clicking in the arrow at the right). In case you need to edit/change this target, you can click on the name of the target and you will see the target configuration again.
 
 ![](https://github.com/lballesterosm/turbo_notes/blob/586dcac3f59315e356bd7010ce913536d8065e72/images/Azure/15_Turbonomic_Azure_Target_Validation.jpg)
+
+
+## Enterprise Agreement
+Adding the Azure Enterprise Agreement allows you to get and analyze information about special prices and reserved instances. This improves the analysis 
 
 
 ## Troubleshooting
