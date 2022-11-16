@@ -1,1 +1,0 @@
-Turbonomic can be installed on VMWare, Hyper V
