@@ -18,6 +18,32 @@ To add GCP as target, you need to complete the following requisites:
 
 
 ## Configuration on GCP
+### Semi-automated way
+You can use this script to configure GCP at Project level:
+
+To use the script:
+1. Download your script to your local machine.
+2. On the GCP homepage, select the GCP project that you want to use.
+
+![image](https://github.com/user-attachments/assets/57d616f3-d3fe-463c-abca-fe7484c15536)
+
+3. In the right side click con Cloud Shell button.
+4. In the upright side of the Cloud Shell, click to select upload.
+
+![image](https://github.com/user-attachments/assets/8b10f326-9e83-4d65-9e04-bfb83bfb85bf)
+
+5. Choose turboconfig.sh file and then upload
+6. In the Cloud shell console, run:
+ 
+**chmod +x turboconfig.sh**
+
+**./turboconfig.sh -s turbonomicsc -r TurboRole**
+
+7. At the end, download the turbokf.json file.
+
+
+### Manual Way
+
 ### API Enablement
 1. Login on the GCP portal with administrator rights.
 2. Select a project in the combo box.
@@ -25,9 +51,11 @@ To add GCP as target, you need to complete the following requisites:
 4. On the search box type **Cloud Resource Management API**
 5. Click on the **Enable** button
 6. Repeat the process for:
-> * Compute Engine API
+> * Cloud Resource Manager API
 > * Cloud Billing API
-> * BigQuery Data Transfer API
+> * BigQuery API
+> * Compute Engine API
+
 
 ### Service Account
 1. Login on the GCP portal with administrator rights.
