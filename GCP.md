@@ -39,7 +39,7 @@ To use the script:
 
 **./turboconfig.sh -s turbonomicsc -r TurboRole**
 
-7. At the end, download the turbokf.json file.
+7. At the end, download the turbokf.json file and to the Turbonomic GCP target configuration section on this document.
 
 
 ### Manual Way
