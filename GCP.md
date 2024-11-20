@@ -39,7 +39,7 @@ To use the script:
 
 **./turboconfig.sh -s turbonomicsc -r TurboRole**
 
-7. At the end, download the turbokf.json file and to the Turbonomic GCP target configuration section on this document.
+7. At the end, download the turbokf.json file and to [Turbonomic GCP target configuration](https://github.com/lballesterosm/turbo_notes/wiki/GCP#turbonomic-gcp-target-configuration).
 
 
 ### Manual Way
@@ -111,7 +111,7 @@ To use the script:
 > * resourcemanager.projects.get
 > * serviceusage.services.get
 
-### Create Custom Role at project level
+### Assing Service Account and Role at project level
 1. Login on the GCP portal with administrator rights.
 2. Select your Project in the combo box.
 3. In the left side, click on **IAM & Admin** and then click on IAM.
@@ -119,6 +119,7 @@ To use the script:
 5. On Add principals click, type the service account email address.
 6. On Assign Roles, select **Turbonomic Custom Role Project Access**
 7. Click on Save.
+8. Go to the [Turbonomic GCP target configuration](https://github.com/lballesterosm/turbo_notes/wiki/GCP#turbonomic-gcp-target-configuration)
 
 
 ### Custom Role at organization level
