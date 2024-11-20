@@ -19,7 +19,7 @@ To add GCP as target, you need to complete the following requisites:
 
 ## Configuration on GCP
 ### Semi-automated way
-You can use this script to configure GCP at Project level:
+You can use this script to configure GCP at Project level: [TurboConfig](https://github.com/lballesterosm/turbo_notes/blob/main/scripts/turboconfig.sh)
 
 To use the script:
 1. Download your script to your local machine.
