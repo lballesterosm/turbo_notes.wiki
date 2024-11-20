@@ -61,7 +61,7 @@ To use the script:
 1. Login on the GCP portal with administrator rights.
 2. Select a project in the combo box.
 3. In the left side, click on **IAM & Admin** and then click on **Service Account**.
-4. In the **Service account name** type **svc-turbonomic** and then click in **Done**.
+4. In the **Service account name** type **turbonomicsc** and then click in **Done**.
 
 > **Important**
 
@@ -74,34 +74,67 @@ To use the script:
 
 > This will automatically download a JSON file to your system.  We will need this in a later step for targeting
 
-### Custom Role
+### Custom Role at project level
 1. Login on the GCP portal with administrator rights.
-2. Select your Organisation in the combo box.
+2. Select your Project in the combo box.
 3. In the left side, click on **IAM & Admin** and then click on **Roles**.
 4. In **Create Role** enter:
-> Title: Turbonomic Custom Role
-> ID: TurboCustomReaderRole
+> Title: Turbonomic Custom Role Project Access
+> ID: TurboRole
 > Role Launch State: General Availability
 5. Click on **Add Permissions**
 6. Search and mark the following permissions:
-> * bigquery.jobs.create
-> * bigquery.tables.get
-> * bigquery.tables.getData
-> * bigquery.tables.list
-> * billing.account.list
-> * billing.resourceAssociations.list
 > * compute.commitments.list
-> * compute.diskTypes.list
 > * compute.disks.get
 > * compute.disks.list
-> * compute.instanceGroupManagers.get
-> * compute.instanceGroupManagers.list
+> * compute.diskTypes.list
 > * compute.instances.get
 > * compute.instances.list
+> * compute.instanceGroupManagers.get
+> * compute.instanceGroupManagers.list
+> * compute.instanceGroup.get
+> * compute.instanceGroup.list
 > * compute.machineTypes.get
 > * compute.machineTypes.list
 > * compute.regions.list
 > * compute.zones.list
+> * container.clusters.get
+> * logging.logEntries.list
+> * logging.views.list
+> * logging.views.get
+> * monitoring.services.get
+> * monitoring.services.list
+> * monitoring.timeSeries.list
+> * resourcemanager.projects.get
+> * serviceusage.services.get
+
+### Custom Role at organization level
+1. Login on the GCP portal with administrator rights.
+2. Select your Organisation in the combo box.
+3. In the left side, click on **IAM & Admin** and then click on **Roles**.
+4. In **Create Role** enter:
+> Title: Turbonomic Custom Role Org Access
+> ID: TurboRoleOrg
+> Role Launch State: General Availability
+5. Click on **Add Permissions**
+6. Search and mark the following permissions:
+> * billing.account.list
+> * billing.resourceAssociations.list
+> * compute.disks.get
+> * compute.disks.list
+> * compute.diskTypes.list
+> * compute.instances.get
+> * compute.instances.list
+> * compute.instanceGroupManagers.get
+> * compute.instanceGroupManagers.list
+> * compute.instanceGroup.get
+> * compute.instanceGroup.list
+> * compute.machineTypes.get
+> * compute.machineTypes.list
+> * compute.regions.list
+> * compute.zones.list
+> * container.clusters.get
+> * logging.logEntries.list
 > * logging.views.list
 > * logging.views.get
 > * monitoring.services.get
@@ -112,6 +145,7 @@ To use the script:
 > * resourcemanager.organizations.get
 > * resourcemanager.projects.get
 > * resourcemanager.projects.list
+> * serviceusage.services.get
 
 ### Role Assignement
 1. Login on the GCP portal with administrator rights.
