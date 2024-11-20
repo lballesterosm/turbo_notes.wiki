@@ -60,28 +60,31 @@ To use the script:
 ### Service Account
 1. Login on the GCP portal with administrator rights.
 2. Select a project in the combo box.
-3. In the left side, click on **IAM & Admin** and then click on **Service Account**.
-4. In the **Service account name** type **turbonomicsc** and then click in **Done**.
+3. In the left side, click on **IAM & Admin** and then click on **Service Accounts**.
+4. In the top-center of the page, clic on **+Create Service Account**.
+5. In the **Service account name** type **turbonomicsc** 
+6. At bottom of service account ID box, click on copy button of the email address, and then click in **Done**.
 
 > **Important**
 
 > Copy the email address of the service account, as we will need that in a later step.
 
 
-5.  Click on the Service Account email address, click the KEYS tab, Add Key, select JSON, click CREATE
+5.  Click on the Service Account email address, click the KEYS tab, Add Key, select Create Key, select JSON and then click CREATE
 
 > **Important:** 
 
 > This will automatically download a JSON file to your system.  We will need this in a later step for targeting
 
-### Custom Role at project level
+### Create Custom Role at project level
 1. Login on the GCP portal with administrator rights.
 2. Select your Project in the combo box.
 3. In the left side, click on **IAM & Admin** and then click on **Roles**.
+4. Click on **+Create Role**.
 4. In **Create Role** enter:
 > Title: Turbonomic Custom Role Project Access
 > ID: TurboRole
-> Role Launch State: General Availability
+> Role Launch State: Alpha
 5. Click on **Add Permissions**
 6. Search and mark the following permissions:
 > * compute.commitments.list
@@ -107,6 +110,16 @@ To use the script:
 > * monitoring.timeSeries.list
 > * resourcemanager.projects.get
 > * serviceusage.services.get
+
+### Create Custom Role at project level
+1. Login on the GCP portal with administrator rights.
+2. Select your Project in the combo box.
+3. In the left side, click on **IAM & Admin** and then click on IAM.
+4. Click on Grant Access.
+5. On Add principals click, type the service account email address.
+6. On Assign Roles, select **Turbonomic Custom Role Project Access**
+7. Click on Save.
+
 
 ### Custom Role at organization level
 1. Login on the GCP portal with administrator rights.
